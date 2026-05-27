@@ -6,12 +6,20 @@
 // ── Menu ─────────────────────────────────────────────────────────────────────
 
 export type MenuCategory =
-  | "Starters"
-  | "Mains"
+  | "Appetizers"
+  | "Soups & Salads"
+  | "Bar Nibbles"
+  | "Main Course"
+  | "Pasta"
   | "Pizza"
+  | "Sandwiches & Burgers"
+  | "Dim Sum"
+  | "Breads & Rice"
+  | "Platters"
   | "Mocktails"
-  | "Desserts"
-  | "Beverages";
+  | "Shakes"
+  | "Beverages"
+  | "Desserts";
 
 export type MenuBadge =
   | "Trending"
@@ -26,7 +34,7 @@ export interface MenuItem {
   name: string;
   description: string;
   price: string;
-  image: string;
+  image?: string;
   category: MenuCategory;
   badge?: MenuBadge;
   veg: boolean;

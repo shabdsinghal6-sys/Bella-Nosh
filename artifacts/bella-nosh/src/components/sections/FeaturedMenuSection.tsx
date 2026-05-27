@@ -9,7 +9,7 @@ import { BellaSectionHeader } from "@/components/bella/BellaSectionHeader";
 import { scrollToSection } from "@/lib/scroll";
 
 export function FeaturedMenuSection() {
-  const [activeCategory, setActiveCategory] = useState<MenuCategory>("Starters");
+  const [activeCategory, setActiveCategory] = useState<MenuCategory>("Appetizers");
 
   const filteredItems = useMemo(
     () => MENU_ITEMS.filter((item) => item.category === activeCategory),
