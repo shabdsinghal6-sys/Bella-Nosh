@@ -1,0 +1,204 @@
+Build a categorized premium gallery system for the Bella Nosh website.
+
+IMPORTANT:
+Do NOT redesign the website.
+Do NOT rebuild completed sections.
+Do NOT change the existing branding, typography, or layout hierarchy.
+
+ONLY focus on:
+- premium gallery architecture
+- immersive visual storytelling
+- categorized gallery experience
+- mobile-first gallery UX
+- cinematic hospitality presentation
+
+Maintain:
+- current design system
+- current premium hospitality feel
+- current responsive behavior
+- current component structure
+
+GOAL:
+Make the gallery experience feel:
+- premium
+- emotional
+- immersive
+- social-media-friendly
+- modern
+- cinematic
+
+The gallery should increase:
+- event inquiries
+- reservations
+- premium perception
+- social sharing
+- emotional attraction
+
+PHASE REQUIREMENTS:
+
+1. CATEGORIZED GALLERY SYSTEM
+
+Create separate premium gallery sections for:
+
+- Food & Dining
+- Night Ambience
+- Weddings
+- Corporate Events
+- Family Functions
+- Property Highlights
+- Couple Experiences
+- Celebration Moments
+
+Each category should feel visually distinct while maintaining brand consistency.
+
+2. PREMIUM GALLERY LAYOUTS
+
+Build:
+- masonry-style layouts
+- cinematic image grids
+- immersive showcase sections
+- responsive media arrangements
+- modern hospitality-style presentation
+
+The layouts should feel:
+- luxurious but approachable
+- editorial
+- social-media-inspired
+- visually immersive
+
+Avoid:
+- generic image carousels
+- cluttered layouts
+- outdated gallery styles
+
+3. MOBILE-FIRST GALLERY EXPERIENCE
+
+Optimize for:
+- swipe-friendly browsing
+- smooth vertical scrolling
+- touch-friendly interactions
+- mobile immersion
+- Instagram-style visual flow
+
+Ensure:
+- responsive scaling
+- strong mobile spacing
+- smooth loading behavior
+- thumb-friendly navigation
+
+4. LIGHTBOX EXPERIENCE
+
+Create a premium lightbox/modal system supporting:
+- fullscreen image viewing
+- swipe navigation
+- smooth transitions
+- optional captions
+- mobile gestures
+
+The lightbox should feel:
+- clean
+- cinematic
+- modern
+- immersive
+
+Avoid:
+- clunky popups
+- slow transitions
+- visually noisy overlays
+
+5. IMAGE OPTIMIZATION SYSTEM
+
+Implement:
+- lazy loading
+- responsive image sizing
+- optimized rendering
+- compressed image handling
+- efficient loading strategy
+
+Ensure:
+- fast loading
+- strong mobile performance
+- Core Web Vitals friendliness
+
+6. REEL/VIDEO SUPPORT
+
+Support:
+- short ambience clips
+- vertical reel embeds
+- cinematic hover previews
+- optional autoplay previews
+- responsive video rendering
+
+Keep video interactions:
+- subtle
+- lightweight
+- performance-friendly
+
+7. GALLERY DATA ARCHITECTURE
+
+Create scalable editable gallery structure.
+
+Suggested structure:
+
+/content/gallery.json
+
+Support:
+- category
+- title
+- image URL
+- optional video URL
+- description
+- featured status
+
+Ensure components dynamically render from data files.
+
+Avoid hardcoding gallery items directly into components.
+
+8. HOVER + TRANSITION DESIGN
+
+Add:
+- premium hover effects
+- cinematic fades
+- subtle motion
+- smooth reveal animations
+- elegant transitions
+
+IMPORTANT:
+Animations should feel:
+- refined
+- premium
+- smooth
+- hospitality-oriented
+
+NOT flashy or excessive.
+
+9. CONVERSION PSYCHOLOGY
+
+The gallery should emotionally communicate:
+- social energy
+- celebration atmosphere
+- premium ambience
+- memorable experiences
+- nightlife warmth
+- Instagrammable environment
+
+Visitors should imagine themselves:
+- dining there
+- celebrating there
+- taking photos there
+- hosting events there
+
+10. IMPORTANT
+
+Focus ONLY on:
+- premium gallery experience
+- categorized storytelling
+- cinematic presentation
+- immersive hospitality visuals
+- mobile-first gallery UX
+
+Do NOT:
+- redesign unrelated sections
+- change overall branding
+- break current responsiveness
+- add bloated animations

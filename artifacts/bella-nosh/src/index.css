@@ -254,3 +254,16 @@
     inset: -1px;
   }
 }
+
+/* ── Cinematic Motion ──────────────────────────────────────────────────────── */
+
+@keyframes ken-burns {
+  0%   { transform: scale(1.03) translate(0%, 0%); }
+  100% { transform: scale(1.09) translate(-1.2%, -0.8%); }
+}
+
+.animate-ken-burns {
+  animation: ken-burns 14s ease-in-out infinite alternate;
+  will-change: transform;
+  transform-origin: center center;
+}

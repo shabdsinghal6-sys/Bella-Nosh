@@ -3,24 +3,50 @@ import { cn } from "@/lib/utils";
 interface HeroBackgroundProps {
   src: string;
   alt: string;
+  /**
+   * Optional autoplay-muted video URL.
+   * When provided the video plays in a loop; the image is shown as poster/fallback.
+   */
+  videoUrl?: string;
+  videoUrlMobile?: string;
 }
 
-export function HeroBackground({ src, alt }: HeroBackgroundProps) {
+export function HeroBackground({ src, alt, videoUrl, videoUrlMobile }: HeroBackgroundProps) {
   return (
     <div className="absolute inset-0 w-full h-full overflow-hidden" aria-hidden="true">
-      <img
-        src={src}
-        alt={alt}
-        className="w-full h-full object-cover object-center scale-[1.03]"
-        loading="eager"
-        fetchPriority="high"
-        decoding="async"
-      />
+      {videoUrl ? (
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          poster={src}
+          className="w-full h-full object-cover object-center"
+          aria-hidden="true"
+        >
+          {/* Mobile-optimised source first if provided */}
+          {videoUrlMobile && (
+            <source src={videoUrlMobile} type="video/mp4" media="(max-width: 768px)" />
+          )}
+          <source src={videoUrl} type="video/mp4" />
+          {/* Fallback image if video not supported */}
+          <img src={src} alt={alt} className="w-full h-full object-cover object-center" />
+        </video>
+      ) : (
+        <img
+          src={src}
+          alt={alt}
+          className="w-full h-full object-cover object-center animate-ken-burns"
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
+        />
+      )}
 
       {/* Base dark layer */}
       <div className="absolute inset-0 bg-black/52" />
 
-      {/* Warm cinematic vignette — edges darker, center lighter */}
+      {/* Warm cinematic vignette — edges darker, centre lighter */}
       <div
         className="absolute inset-0"
         style={{
