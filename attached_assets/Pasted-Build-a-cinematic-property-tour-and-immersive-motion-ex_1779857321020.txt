@@ -1,0 +1,192 @@
+Build a cinematic property tour and immersive motion experience system for the Bella Nosh website.
+
+IMPORTANT:
+Do NOT redesign the existing website.
+Do NOT rebuild completed sections.
+Do NOT change the existing branding, typography, or layout structure.
+
+ONLY focus on:
+- cinematic storytelling
+- immersive motion experience
+- premium hospitality atmosphere
+- property walkthrough presentation
+- emotional visual flow
+
+The website should feel:
+- premium
+- cinematic
+- immersive
+- warm
+- nightlife-inspired
+- social-media-friendly
+- emotionally aspirational
+
+GOAL:
+Make visitors emotionally feel:
+“I want to experience this place.”
+
+Maintain:
+- current design system
+- current responsiveness
+- current component architecture
+- current premium branding
+
+PHASE REQUIREMENTS:
+
+1. CINEMATIC HERO VIDEO EXPERIENCE
+
+Create an immersive hero media experience supporting:
+- cinematic property walkthrough videos
+- ambient background loops
+- mobile-optimized hero videos
+- graceful fallback images
+- smooth overlay transitions
+
+The hero should feel:
+- luxurious but approachable
+- modern hospitality-focused
+- emotionally immersive
+
+Avoid:
+- loud flashy effects
+- excessive animations
+- cluttered overlays
+
+2. PROPERTY TOUR SYSTEM
+
+Build a dedicated property tour experience supporting:
+- lounge walkthrough
+- dining area showcase
+- night ambience showcase
+- food atmosphere visuals
+- event ambience visuals
+- cinematic storytelling sections
+
+Support:
+- video sections
+- image/video combinations
+- smooth scroll storytelling
+- responsive media behavior
+
+3. REEL-STYLE IMMERSIVE SECTIONS
+
+Create modern social-media-inspired visual sections.
+
+Support:
+- vertical reel-style cards
+- cinematic hover interactions
+- smooth reveal animations
+- immersive section transitions
+- premium motion timing
+
+The experience should feel:
+- Instagram-friendly
+- Gen Z attractive
+- modern hospitality-oriented
+
+4. SCROLL-TRIGGERED STORYTELLING
+
+Add tasteful motion behaviors:
+- fade reveals
+- subtle parallax
+- cinematic section entrances
+- smooth scroll transitions
+- ambient visual movement
+
+IMPORTANT:
+Keep animations:
+- lightweight
+- premium
+- subtle
+- performance-friendly
+
+Avoid:
+- excessive motion
+- distracting effects
+- laggy interactions
+
+5. NIGHT AMBIENCE PRESENTATION
+
+Create dedicated atmosphere-focused sections highlighting:
+- lighting
+- mood
+- crowd energy
+- ambience
+- celebration environment
+- social experiences
+
+Focus on emotional immersion rather than just visuals.
+
+6. MOBILE-FIRST VIDEO OPTIMIZATION
+
+Ensure:
+- videos load efficiently
+- responsive scaling works properly
+- vertical mobile layouts feel natural
+- scroll experience remains smooth
+- mobile performance stays strong
+
+Support:
+- lazy loading
+- optimized playback
+- muted autoplay where appropriate
+- touch-friendly interactions
+
+7. MEDIA ARCHITECTURE
+
+Create reusable media components supporting:
+- image/video reuse
+- categorized cinematic sections
+- future content expansion
+- easy media replacement
+
+Suggested structure:
+
+/content/media.json
+/content/property-tour.json
+
+8. PERFORMANCE REQUIREMENTS
+
+Maintain:
+- fast loading
+- optimized rendering
+- smooth scrolling
+- Core Web Vitals friendliness
+
+Use:
+- lazy loading
+- optimized media sizing
+- compressed video handling
+- performance-conscious motion design
+
+9. CONVERSION PSYCHOLOGY
+
+The cinematic experience should subtly increase:
+- reservation desire
+- event inquiries
+- social-media sharing
+- premium perception
+- emotional attachment
+
+The site should feel like:
+- a destination
+- an experience
+- a social hotspot
+- a celebration venue
+
+—not just a restaurant website.
+
+10. IMPORTANT
+
+Focus ONLY on:
+- cinematic storytelling
+- immersive hospitality presentation
+- premium emotional experience
+- motion refinement
+- property walkthrough systems
+
+Do NOT:
+- redesign unrelated sections
+- change the entire UI
+- break existing responsiveness
+- create bloated animations

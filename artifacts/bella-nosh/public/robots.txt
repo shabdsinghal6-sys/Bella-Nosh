@@ -1,2 +1,9 @@
 User-agent: *
 Allow: /
+
+# Sitemap
+Sitemap: https://www.bellanosh.in/sitemap.xml
+
+# Block dev/internal paths
+Disallow: /__replco/
+Disallow: /__vite/
