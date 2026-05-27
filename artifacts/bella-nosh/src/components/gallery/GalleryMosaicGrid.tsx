@@ -5,9 +5,10 @@ import type { GalleryTile } from "./galleryData";
 
 interface GalleryMosaicGridProps {
   tiles: GalleryTile[];
+  /** Called with tile index when a tile is clicked — used to open lightbox */
+  onTileClick?: (index: number) => void;
 }
 
-// Maps our span names to Tailwind grid classes
 const SPAN_CLASSES: Record<GalleryTile["span"], string> = {
   large: "col-span-2 row-span-2",
   tall:  "col-span-1 row-span-2",
@@ -15,7 +16,7 @@ const SPAN_CLASSES: Record<GalleryTile["span"], string> = {
   small: "col-span-1 row-span-1",
 };
 
-export function GalleryMosaicGrid({ tiles }: GalleryMosaicGridProps) {
+export function GalleryMosaicGrid({ tiles, onTileClick }: GalleryMosaicGridProps) {
   return (
     <div
       className="grid grid-cols-3 md:grid-cols-4 auto-rows-[140px] md:auto-rows-[180px] gap-2 md:gap-2.5"
@@ -32,9 +33,11 @@ export function GalleryMosaicGrid({ tiles }: GalleryMosaicGridProps) {
           transition={{ duration: 0.5, delay: i * 0.06, ease: "easeOut" }}
           data-testid={`gallery-tile-${tile.id}`}
           className={cn(
-            "group relative overflow-hidden rounded-xl cursor-pointer",
+            "group relative overflow-hidden rounded-xl",
+            onTileClick ? "cursor-pointer" : "cursor-default",
             SPAN_CLASSES[tile.span]
           )}
+          onClick={() => onTileClick?.(i)}
         >
           {/* Image */}
           <img

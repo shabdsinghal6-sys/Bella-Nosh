@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback } from "react";
+import { useLocation } from "wouter";
 import { cn } from "@/lib/utils";
 import { Menu, X } from "lucide-react";
 import { BellaButton } from "./BellaButton";
@@ -6,12 +7,18 @@ import { NavLogo } from "@/components/nav/NavLogo";
 import { NavDesktopLinks } from "@/components/nav/NavDesktopLinks";
 import { NavMobileMenu } from "@/components/nav/NavMobileMenu";
 
-const NAV_LINKS = [
+type NavLink = {
+  label: string;
+  anchor: string;
+  href?: string;
+};
+
+const NAV_LINKS: NavLink[] = [
   { label: "Experience", anchor: "experience" },
-  { label: "The Menu", anchor: "menu" },
-  { label: "Events", anchor: "events" },
-  { label: "Gallery", anchor: "gallery" },
-  { label: "Contact", anchor: "contact" },
+  { label: "The Menu",   anchor: "menu" },
+  { label: "Events",     anchor: "events" },
+  { label: "Gallery",    anchor: "gallery", href: "/gallery" },
+  { label: "Contact",    anchor: "contact" },
 ];
 
 const WHATSAPP_URL = "https://wa.me/919050900233";
@@ -24,6 +31,9 @@ export function BellaNav() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeAnchor, setActiveAnchor] = useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [location, navigate] = useLocation();
+
+  const isHomePage = location === "/" || location === "";
 
   /* Scroll state — compact navbar after 40px */
   useEffect(() => {
@@ -32,8 +42,9 @@ export function BellaNav() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  /* Active section tracking via IntersectionObserver */
+  /* Active section tracking via IntersectionObserver — homepage only */
   useEffect(() => {
+    if (!isHomePage) return;
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
@@ -47,7 +58,7 @@ export function BellaNav() {
       if (el) observer.observe(el);
     });
     return () => observer.disconnect();
-  }, []);
+  }, [isHomePage]);
 
   /* Lock body scroll while mobile menu is open */
   useEffect(() => {
@@ -55,10 +66,27 @@ export function BellaNav() {
     return () => { document.body.style.overflow = ""; };
   }, [mobileMenuOpen]);
 
-  const handleLinkClick = useCallback((anchor: string) => {
-    scrollTo(anchor);
-    setMobileMenuOpen(false);
-  }, []);
+  const handleLinkClick = useCallback(
+    (anchor: string) => {
+      const link = NAV_LINKS.find((l) => l.anchor === anchor);
+      setMobileMenuOpen(false);
+
+      /* If link has a dedicated page, navigate there */
+      if (link?.href) {
+        navigate(link.href);
+        return;
+      }
+
+      /* Otherwise scroll to anchor, navigating home first if needed */
+      if (!isHomePage) {
+        navigate("/");
+        setTimeout(() => scrollTo(anchor), 120);
+      } else {
+        scrollTo(anchor);
+      }
+    },
+    [isHomePage, navigate]
+  );
 
   return (
     <>
@@ -71,7 +99,13 @@ export function BellaNav() {
         )}
       >
         <div className="max-w-7xl mx-auto px-5 md:px-8 flex items-center justify-between gap-6">
-          <NavLogo scrolled={isScrolled} onClick={() => scrollTo("hero")} />
+          <NavLogo
+            scrolled={isScrolled}
+            onClick={() => {
+              if (!isHomePage) navigate("/");
+              else scrollTo("hero");
+            }}
+          />
 
           <NavDesktopLinks
             links={NAV_LINKS}
@@ -84,7 +118,14 @@ export function BellaNav() {
             <BellaButton
               variant="cinematic"
               size="sm"
-              onClick={() => scrollTo("reservation")}
+              onClick={() => {
+                if (!isHomePage) {
+                  navigate("/");
+                  setTimeout(() => scrollTo("reservation"), 120);
+                } else {
+                  scrollTo("reservation");
+                }
+              }}
               data-testid="nav-reserve-btn"
             >
               Reservations
@@ -113,7 +154,14 @@ export function BellaNav() {
         links={NAV_LINKS}
         activeAnchor={activeAnchor}
         onLinkClick={handleLinkClick}
-        onReserve={() => handleLinkClick("reservation")}
+        onReserve={() => {
+          if (!isHomePage) {
+            navigate("/");
+            setTimeout(() => scrollTo("reservation"), 120);
+          } else {
+            handleLinkClick("reservation");
+          }
+        }}
         onWhatsApp={() => {
           window.open(WHATSAPP_URL, "_blank", "noopener");
           setMobileMenuOpen(false);

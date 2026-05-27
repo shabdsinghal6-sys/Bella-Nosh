@@ -88,7 +88,8 @@ export type GalleryCategory =
   | "wedding"
   | "corporate"
   | "family"
-  | "property";
+  | "property"
+  | "couple";
 
 export interface ReelItem {
   id: string;
@@ -107,6 +108,7 @@ export interface GalleryTile {
   id: string;
   src: string;
   alt: string;
+  caption?: string;
   span: "small" | "tall" | "wide" | "large";
   category: GalleryCategory;
   videoUrl?: string;
