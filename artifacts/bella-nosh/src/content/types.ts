@@ -63,7 +63,32 @@ export interface EventPackage {
   highlighted?: boolean;
 }
 
+export interface UpcomingEvent {
+  id: string;
+  title: string;
+  date: string;
+  eventType: EventType | string;
+  bannerImage: string;
+  bannerImageAlt: string;
+  description: string;
+  cta: string;
+  ctaWhatsAppMsg?: string;
+  pricingInfo?: string;
+  featured?: boolean;
+}
+
 // ── Gallery ──────────────────────────────────────────────────────────────────
+
+export type GalleryCategory =
+  | "food"
+  | "ambience"
+  | "celebration"
+  | "drinks"
+  | "crowd"
+  | "wedding"
+  | "corporate"
+  | "family"
+  | "property";
 
 export interface ReelItem {
   id: string;
@@ -74,6 +99,7 @@ export interface ReelItem {
   views: string;
   tag: string;
   instagramUrl?: string;
+  videoUrl?: string;
   featured?: boolean;
 }
 
@@ -82,7 +108,8 @@ export interface GalleryTile {
   src: string;
   alt: string;
   span: "small" | "tall" | "wide" | "large";
-  category: "food" | "ambience" | "celebration" | "drinks" | "crowd";
+  category: GalleryCategory;
+  videoUrl?: string;
   featured?: boolean;
 }
 
@@ -98,6 +125,8 @@ export interface Review {
   rating: 5 | 4;
   featured?: boolean;
   platform?: "Google" | "Zomato" | "JustDial";
+  image?: string;
+  instagramHandle?: string;
 }
 
 export interface ExperienceTile {
@@ -171,6 +200,14 @@ export interface InstagramSocialCue {
   label: string;
 }
 
+export interface AnnouncementBanner {
+  enabled: boolean;
+  message: string;
+  cta?: string;
+  ctaHref?: string;
+  dismissible?: boolean;
+}
+
 // ── SEO ───────────────────────────────────────────────────────────────────────
 
 export interface SeoPage {
@@ -180,4 +217,5 @@ export interface SeoPage {
   metaDescription: string;
   localKeywords: string[];
   ogImage?: string;
+  canonicalUrl?: string;
 }

@@ -3,6 +3,19 @@
  *
  * Guest reviews, experience tiles, and aggregate rating data.
  * Add/edit reviews here — they populate the testimonials section.
+ *
+ * Fields per review:
+ *   id             — unique slug
+ *   quote          — review text
+ *   author         — customer name
+ *   location       — city/area
+ *   occasion       — visit type label
+ *   occasionEmoji  — emoji for the occasion
+ *   rating         — 4 or 5 stars
+ *   platform       — "Google" | "Zomato" | "JustDial"
+ *   featured       — true = shown as the hero review (only one should be true)
+ *   image          — optional customer/avatar photo URL
+ *   instagramHandle — optional e.g. "@aryan_eats"
  */
 
 import type { Review, ExperienceTile, AggregateRating } from "./types";
@@ -54,6 +67,7 @@ export const REVIEWS: Review[] = [
     occasionEmoji: "⭐",
     rating: 5,
     platform: "JustDial",
+    instagramHandle: "@aryan_eats",
   },
   {
     id: "sneha-anniversary",

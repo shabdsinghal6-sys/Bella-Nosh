@@ -24,6 +24,8 @@ export const CONTACT = {
   phoneRaw: "919050900233",
   phoneUrl: "tel:+919050900233",
   whatsAppUrl: "https://wa.me/919050900233",
+  email: "hello@bellanosh.in",
+  emailUrl: "mailto:hello@bellanosh.in",
 } as const;
 
 // ── Location ──────────────────────────────────────────────────────────────────

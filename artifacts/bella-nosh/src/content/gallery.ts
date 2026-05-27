@@ -2,7 +2,18 @@
  * Bella Nosh — Gallery Content
  *
  * Reels and mosaic gallery tiles.
- * Update images, captions, and Instagram metadata here.
+ * Update images, captions, and metadata here.
+ *
+ * Gallery categories:
+ *   "food"       — Food & Dining shots
+ *   "ambience"   — Night Ambience / lounge atmosphere
+ *   "celebration"— General celebrations
+ *   "drinks"     — Mocktails & beverages
+ *   "crowd"      — Guest crowd energy
+ *   "wedding"    — Weddings & sangeet events
+ *   "corporate"  — Corporate events & team outings
+ *   "family"     — Family functions & gatherings
+ *   "property"   — Property highlights & interiors
  */
 
 import type { ReelItem, GalleryTile } from "./types";
@@ -54,6 +65,7 @@ export const REELS: ReelItem[] = [
 ];
 
 export const GALLERY_TILES: GalleryTile[] = [
+  // ── Celebrations ────────────────────────────────────────────────────────────
   {
     id: "tile-1",
     src: "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?q=80&w=900&auto=format&fit=crop",
@@ -62,6 +74,8 @@ export const GALLERY_TILES: GalleryTile[] = [
     category: "celebration",
     featured: true,
   },
+
+  // ── Drinks ──────────────────────────────────────────────────────────────────
   {
     id: "tile-2",
     src: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=700&auto=format&fit=crop",
@@ -69,6 +83,8 @@ export const GALLERY_TILES: GalleryTile[] = [
     span: "tall",
     category: "drinks",
   },
+
+  // ── Food ────────────────────────────────────────────────────────────────────
   {
     id: "tile-3",
     src: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=700&auto=format&fit=crop",
@@ -76,6 +92,8 @@ export const GALLERY_TILES: GalleryTile[] = [
     span: "small",
     category: "food",
   },
+
+  // ── Crowd ───────────────────────────────────────────────────────────────────
   {
     id: "tile-4",
     src: "https://images.unsplash.com/photo-1529543544282-ea669407fca3?q=80&w=700&auto=format&fit=crop",
@@ -83,6 +101,8 @@ export const GALLERY_TILES: GalleryTile[] = [
     span: "wide",
     category: "crowd",
   },
+
+  // ── Food ────────────────────────────────────────────────────────────────────
   {
     id: "tile-5",
     src: "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?q=80&w=700&auto=format&fit=crop",
@@ -90,6 +110,8 @@ export const GALLERY_TILES: GalleryTile[] = [
     span: "small",
     category: "food",
   },
+
+  // ── Ambience ────────────────────────────────────────────────────────────────
   {
     id: "tile-6",
     src: "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=700&auto=format&fit=crop",
@@ -97,6 +119,8 @@ export const GALLERY_TILES: GalleryTile[] = [
     span: "tall",
     category: "ambience",
   },
+
+  // ── Food ────────────────────────────────────────────────────────────────────
   {
     id: "tile-7",
     src: "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?q=80&w=700&auto=format&fit=crop",
@@ -110,5 +134,76 @@ export const GALLERY_TILES: GalleryTile[] = [
     alt: "Fresh colourful food spread",
     span: "wide",
     category: "food",
+  },
+
+  // ── Weddings ────────────────────────────────────────────────────────────────
+  {
+    id: "tile-wedding-1",
+    src: "https://images.unsplash.com/photo-1519225421980-715cb0fe00df?q=80&w=900&auto=format&fit=crop",
+    alt: "Wedding reception décor at Bella Nosh",
+    span: "large",
+    category: "wedding",
+  },
+  {
+    id: "tile-wedding-2",
+    src: "https://images.unsplash.com/photo-1464699908537-0954e50791ee?q=80&w=700&auto=format&fit=crop",
+    alt: "Floral centrepiece for wedding dinner",
+    span: "tall",
+    category: "wedding",
+  },
+
+  // ── Corporate Events ────────────────────────────────────────────────────────
+  {
+    id: "tile-corporate-1",
+    src: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=900&auto=format&fit=crop",
+    alt: "Corporate team dinner at Bella Nosh",
+    span: "wide",
+    category: "corporate",
+  },
+  {
+    id: "tile-corporate-2",
+    src: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=700&auto=format&fit=crop",
+    alt: "Professional private dining setup",
+    span: "small",
+    category: "corporate",
+  },
+
+  // ── Family Functions ────────────────────────────────────────────────────────
+  {
+    id: "tile-family-1",
+    src: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=900&auto=format&fit=crop",
+    alt: "Family gathering with a festive spread",
+    span: "wide",
+    category: "family",
+  },
+  {
+    id: "tile-family-2",
+    src: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=700&auto=format&fit=crop",
+    alt: "Multi-course family dinner at Bella Nosh",
+    span: "small",
+    category: "family",
+  },
+
+  // ── Property Highlights ─────────────────────────────────────────────────────
+  {
+    id: "tile-property-1",
+    src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=900&auto=format&fit=crop",
+    alt: "Bella Nosh interior — premium lounge seating",
+    span: "large",
+    category: "property",
+  },
+  {
+    id: "tile-property-2",
+    src: "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?q=80&w=700&auto=format&fit=crop",
+    alt: "Ambient bar and lounge area",
+    span: "tall",
+    category: "property",
+  },
+  {
+    id: "tile-property-3",
+    src: "https://images.unsplash.com/photo-1484980972926-edee96e0960d?q=80&w=700&auto=format&fit=crop",
+    alt: "Outdoor patio and entrance area",
+    span: "small",
+    category: "property",
   },
 ];

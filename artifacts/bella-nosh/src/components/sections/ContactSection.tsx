@@ -3,7 +3,7 @@ import { BellaSectionHeader } from "@/components/bella/BellaSectionHeader";
 import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
-import { CONTACT, LOCATION, BRAND, SOCIAL } from "@/content/config";
+import { CONTACT, LOCATION, BRAND, CONTACT_DETAILS } from "@/content/config";
 
 const ICON_MAP = { MapPin, Clock, Phone, Mail } as const;
 
@@ -12,33 +12,6 @@ const WHATSAPP_EVENTS_URL =
   encodeURIComponent(
     "Hi Bella Nosh! 🎉 I'd like to enquire about a special occasion or private event. Can we talk?"
   );
-
-const contactDetails = [
-  {
-    icon: "MapPin" as const,
-    label: "Location",
-    value: LOCATION.fullAddress,
-    action: { label: "Get Directions", href: LOCATION.mapUrl },
-  },
-  {
-    icon: "Clock" as const,
-    label: "Hours",
-    value: "Monday – Sunday · 2:00 PM – 11:30 PM",
-    action: null,
-  },
-  {
-    icon: "Phone" as const,
-    label: "Phone",
-    value: CONTACT.phone,
-    action: { label: "Call Now", href: CONTACT.phoneUrl },
-  },
-  {
-    icon: "Mail" as const,
-    label: "Website",
-    value: BRAND.website,
-    action: { label: "Visit Site", href: BRAND.websiteUrl },
-  },
-];
 
 export function ContactSection() {
   return (
@@ -62,8 +35,8 @@ export function ContactSection() {
             />
 
             <div className="flex flex-col gap-7">
-              {contactDetails.map((item, i) => {
-                const Icon = ICON_MAP[item.icon];
+              {CONTACT_DETAILS.map((item, i) => {
+                const Icon = ICON_MAP[item.icon as keyof typeof ICON_MAP];
                 return (
                   <motion.div
                     key={i}
@@ -75,7 +48,7 @@ export function ContactSection() {
                     className="flex gap-4 items-start"
                   >
                     <div className="mt-0.5 shrink-0 w-9 h-9 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
-                      <Icon size={16} />
+                      {Icon && <Icon size={16} />}
                     </div>
                     <div className="flex-1">
                       <p className="text-[11px] uppercase tracking-widest text-muted-foreground font-medium mb-1">

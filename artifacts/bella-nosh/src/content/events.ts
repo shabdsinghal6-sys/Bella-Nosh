@@ -1,14 +1,14 @@
 /**
  * Bella Nosh — Events Content
  *
- * Event types, celebration packages, and WhatsApp builder.
- * Edit package prices, features, and event types here.
+ * Event types, celebration packages, upcoming events, and WhatsApp builder.
+ * Edit package prices, features, upcoming event listings, and event types here.
  */
 
-import type { EventType, EventTypeItem, EventPackage } from "./types";
+import type { EventType, EventTypeItem, EventPackage, UpcomingEvent } from "./types";
 import { CONTACT } from "./config";
 
-export { type EventType, type EventTypeItem, type EventPackage };
+export { type EventType, type EventTypeItem, type EventPackage, type UpcomingEvent };
 
 export const WHATSAPP_NUMBER = CONTACT.phoneRaw;
 
@@ -124,5 +124,58 @@ export const EVENT_PACKAGES: EventPackage[] = [
       "Photographer coordination support",
       "Personalised menu cards",
     ],
+  },
+];
+
+// ── Upcoming Events ───────────────────────────────────────────────────────────
+// Add or remove events here. Set `featured: true` for the hero spotlight.
+// Leave the array empty if there are no upcoming events.
+
+export const UPCOMING_EVENTS: UpcomingEvent[] = [
+  {
+    id: "lounge-night-june",
+    title: "Friday Lounge Night",
+    date: "Every Friday · 7 PM onwards",
+    eventType: "Private Lounge",
+    bannerImage:
+      "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1400&auto=format&fit=crop",
+    bannerImageAlt: "Bella Nosh lounge night ambience",
+    description:
+      "Unwind after the week with ambient sets, curated mocktails, and the city's best lounge vibe. Walk-ins welcome — reservations recommended.",
+    cta: "Reserve Your Spot",
+    ctaWhatsAppMsg:
+      "Hi Bella Nosh! I'd like to reserve a spot for Friday Lounge Night. Please share availability.",
+    pricingInfo: "No cover charge · À la carte",
+    featured: true,
+  },
+  {
+    id: "birthday-special-june",
+    title: "Birthday Bash Special",
+    date: "Open Dates — Book 3 Days in Advance",
+    eventType: "Birthday",
+    bannerImage:
+      "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?q=80&w=1400&auto=format&fit=crop",
+    bannerImageAlt: "Birthday celebration setup at Bella Nosh",
+    description:
+      "Surprise your person. We handle the décor, cake, and mood — you just bring the crew. Custom setups available for groups of 4 to 50+.",
+    cta: "Plan My Birthday",
+    ctaWhatsAppMsg:
+      "Hi Bella Nosh! I'd like to plan a birthday celebration. Can you share the available packages?",
+    pricingInfo: "Packages from ₹2,500/person",
+  },
+  {
+    id: "corporate-lunch-july",
+    title: "Corporate Lunch & Private Dining",
+    date: "Weekdays · Advance Booking Required",
+    eventType: "Corporate",
+    bannerImage:
+      "https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1400&auto=format&fit=crop",
+    bannerImageAlt: "Corporate dining setup at Bella Nosh",
+    description:
+      "Impress clients or reward your team with a premium private dining experience. Curated set menus, private cabin, and professional hosting.",
+    cta: "Enquire for Corporate",
+    ctaWhatsAppMsg:
+      "Hi Bella Nosh! I'd like to enquire about corporate dining or a private team event. Please share details.",
+    pricingInfo: "Custom pricing available",
   },
 ];

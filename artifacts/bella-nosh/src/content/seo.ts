@@ -4,6 +4,15 @@
  * Structured data for each page/route. Used to populate meta tags,
  * JSON-LD, and Open Graph. Integrate with react-helmet or a SSR
  * framework when ready to render per-page SEO dynamically.
+ *
+ * Fields per page:
+ *   slug            — route path e.g. "/" or "/menu"
+ *   title           — short page name
+ *   metaTitle       — full <title> tag string (keep under 60 chars)
+ *   metaDescription — meta description (keep under 160 chars)
+ *   localKeywords   — local SEO keyword list
+ *   ogImage         — Open Graph image URL (1200×630 recommended)
+ *   canonicalUrl    — canonical URL (set when page has a preferred URL)
  */
 
 import type { SeoPage } from "./types";
@@ -31,6 +40,7 @@ export const SEO_PAGES: SeoPage[] = [
     ],
     ogImage:
       "https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1200&auto=format&fit=crop",
+    canonicalUrl: BRAND.websiteUrl,
   },
   {
     slug: "/menu",
@@ -45,6 +55,7 @@ export const SEO_PAGES: SeoPage[] = [
       "loaded fries murthal",
       "desserts sonipat lounge",
     ],
+    canonicalUrl: `${BRAND.websiteUrl}/menu`,
   },
   {
     slug: "/events",
@@ -59,6 +70,7 @@ export const SEO_PAGES: SeoPage[] = [
       "corporate events haryana",
       "celebration packages sonipat",
     ],
+    canonicalUrl: `${BRAND.websiteUrl}/events`,
   },
   {
     slug: "/gallery",
@@ -72,6 +84,7 @@ export const SEO_PAGES: SeoPage[] = [
       "murthal road food photos",
       "bella nosh moments",
     ],
+    canonicalUrl: `${BRAND.websiteUrl}/gallery`,
   },
 ];
 

@@ -1,8 +1,8 @@
 /**
  * Bella Nosh — Homepage Content
  *
- * Hero copy, social proof stats, experience categories, menu hero,
- * and Instagram social cues — all editable from one place.
+ * Hero copy, announcement banner, social proof stats, experience categories,
+ * menu hero, and Instagram social cues — all editable from one place.
  */
 
 import type {
@@ -10,7 +10,19 @@ import type {
   SocialProofItem,
   ExperienceCategory,
   InstagramSocialCue,
+  AnnouncementBanner,
 } from "./types";
+
+// ── Announcement Banner ───────────────────────────────────────────────────────
+// Set `enabled: false` to hide the banner site-wide.
+
+export const ANNOUNCEMENT_BANNER: AnnouncementBanner = {
+  enabled: false,
+  message: "🎉 Friday Lounge Nights are back! Reserve your spot now.",
+  cta: "Book a Table",
+  ctaHref: "#reservation",
+  dismissible: true,
+};
 
 // ── Hero ──────────────────────────────────────────────────────────────────────
 
