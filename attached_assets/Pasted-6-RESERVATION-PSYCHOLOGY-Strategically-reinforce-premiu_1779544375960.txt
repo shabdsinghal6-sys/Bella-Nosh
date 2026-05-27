@@ -1,0 +1,93 @@
+6. RESERVATION PSYCHOLOGY
+Strategically reinforce:
+- premium atmosphere
+- limited seating perception
+- memorable experiences
+- celebration culture
+- social desirability
+
+Subtly encourage:
+- faster inquiry action
+- reservation completion
+- WhatsApp conversations
+
+WITHOUT feeling pushy or sales-heavy.
+
+7. TRUST & SOCIAL SIGNALS
+Subtly integrate:
+- popularity cues
+- customer trust indicators
+- premium atmosphere reinforcement
+- celebration credibility
+- social energy
+
+The trust system should feel:
+- authentic
+- elegant
+- emotionally reassuring
+
+Avoid:
+- fake urgency
+- cluttered trust badges
+- excessive review dumping
+
+8. REACT COMPONENT ARCHITECTURE
+Organize everything into:
+- reusable React components
+- scalable booking sections
+- maintainable frontend structure
+- modular form systems
+- reusable CTA systems
+
+Avoid:
+- giant monolithic reservation files
+- duplicated form logic
+- tightly coupled structures
+
+9. PERFORMANCE OPTIMIZATION
+Structure the reservation system for:
+- lightweight rendering
+- fast mobile responsiveness
+- scalable frontend performance
+- smooth interaction handling
+
+Avoid:
+- heavy form libraries
+- render-heavy animations
+- unnecessary dependencies
+
+10. VISUAL CONSISTENCY
+Maintain consistency with previous phases:
+- cinematic hospitality branding
+- premium-modern atmosphere
+- warm immersive aesthetics
+- socially vibrant identity
+- clean luxury balance
+
+11. REAL BUSINESS CONTEXT
+Subtly integrate:
+- Bella Nosh branding
+- Murthal Road identity
+- premium lounge positioning
+- modern hospitality atmosphere
+- celebration-focused culture
+
+IMPORTANT:
+Do NOT generate:
+- backend booking database
+- payment processing
+- advanced CRM systems
+- email automation
+- backend APIs
+- footer
+- full admin systems
+
+ONLY create:
+- premium reservation frontend UX
+- WhatsApp inquiry conversion system
+- mobile-first booking experience
+- scalable frontend booking architecture
+- conversion-focused CTA systems
+
+The final output should feel like:
+a modern premium hospitality reservation experience optimized for emotional conversion, frictionless mobile booking, WhatsApp inquiries, and Replit frontend scalability.

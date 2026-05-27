@@ -1,0 +1,148 @@
+Build a complete admin-friendly editable content management architecture for the Bella Nosh website.
+
+IMPORTANT:
+Do NOT redesign the website UI.
+Do NOT change the existing visual branding.
+Do NOT rebuild completed sections.
+
+ONLY focus on making the website dynamically editable and scalable.
+
+Current stack already includes:
+- modular React component structure
+- reusable UI system
+- menu system
+- gallery system
+- reservation system
+- event system
+- homepage sections
+
+Your task is to convert important restaurant/business content into a reusable editable data-driven architecture.
+
+GOAL:
+Allow future updates without major coding changes.
+
+Create a centralized content architecture using structured data files.
+
+Recommended structure:
+
+/content
+   menu.json
+   events.json
+   gallery.json
+   reviews.json
+   seo-pages.json
+   config.json
+   homepage.json
+   contact.json
+
+Requirements:
+
+1. MENU SYSTEM
+Move menu items into editable structured data.
+Support:
+- categories
+- pricing
+- bestseller tags
+- trending items
+- seasonal items
+- descriptions
+- image URLs
+
+2. EVENT SYSTEM
+Create editable event structure supporting:
+- event title
+- date
+- event type
+- banner image
+- CTA
+- event description
+- pricing info
+
+3. GALLERY SYSTEM
+Create categorized editable gallery architecture.
+
+Categories:
+- Food & Dining
+- Night Ambience
+- Weddings
+- Corporate Events
+- Family Functions
+- Property Highlights
+
+Support:
+- image URL
+- title
+- category
+- optional reel/video URL
+
+4. HOMEPAGE CONTENT
+Make editable:
+- hero headings
+- subheadings
+- CTA text
+- featured sections
+- announcement banners
+- promotional text
+
+5. CONTACT SYSTEM
+Create editable config for:
+- phone numbers
+- WhatsApp number
+- email
+- Google Maps link
+- operating hours
+- Instagram links
+- social media links
+
+6. TESTIMONIAL SYSTEM
+Move reviews/testimonials into editable data structure.
+
+Support:
+- customer name
+- rating
+- review text
+- optional image
+- optional Instagram handle
+
+7. SEO SYSTEM
+Create editable SEO metadata architecture.
+
+Support:
+- page titles
+- meta descriptions
+- OpenGraph data
+- local SEO keywords
+- canonical URLs
+
+8. ARCHITECTURE REQUIREMENTS
+- avoid hardcoding restaurant content directly into components
+- components should dynamically render from data files
+- maintain clean modular architecture
+- preserve existing design system
+- preserve existing responsive behavior
+- preserve current UI structure
+
+9. PERFORMANCE REQUIREMENTS
+- avoid unnecessary rerenders
+- optimize image handling
+- keep architecture scalable
+- maintain fast mobile performance
+
+10. DEVELOPER EXPERIENCE
+Structure the system so future updates are simple even for beginner developers.
+
+IMPORTANT:
+Do not over-engineer into a heavy CMS yet.
+Use a lightweight scalable JSON/data-driven approach.
+
+Preserve:
+- current visual design
+- animations
+- layout hierarchy
+- premium hospitality feel
+
+Focus ONLY on:
+- editable architecture
+- scalability
+- maintainability
+- modular content systems

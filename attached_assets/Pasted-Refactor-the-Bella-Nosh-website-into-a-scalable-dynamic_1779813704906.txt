@@ -1,0 +1,118 @@
+Refactor the Bella Nosh website into a scalable dynamic content architecture.
+
+IMPORTANT:
+Do NOT redesign the visual UI.
+Maintain the existing branding, layout, component styling, spacing, and hospitality aesthetic.
+
+The goal is to convert hardcoded content into reusable editable data-driven systems.
+
+Create a centralized content architecture using modular JSON/data files.
+
+Recommended structure:
+
+/content
+   menu.json
+   events.json
+   gallery.json
+   reviews.json
+   seo-pages.json
+   config.json
+   homepage.json
+
+Requirements:
+
+1. MENU SYSTEM
+- Move all menu items into dynamic structured data
+- Categories should be editable
+- Support:
+  - name
+  - description
+  - price
+  - image
+  - bestseller tag
+  - trending tag
+  - seasonal tag
+  - category
+
+2. EVENTS SYSTEM
+Create editable event data supporting:
+- title
+- description
+- date
+- event type
+- CTA text
+- media
+- featured flag
+
+3. GALLERY SYSTEM
+Create reusable gallery/reels structure supporting:
+- image/video
+- caption
+- category
+- featured flag
+- Instagram/reel compatibility
+
+4. CONTACT + CONFIG SYSTEM
+Move editable business details into config.json:
+- phone numbers
+- WhatsApp number
+- address
+- timings
+- Instagram URL
+- Google Maps link
+- reservation links
+
+5. HOMEPAGE CONTENT SYSTEM
+Create editable homepage content:
+- hero headline
+- hero subheadline
+- featured campaigns
+- CTA text
+- announcement banners
+- featured dishes
+- social proof stats
+
+6. SEO CONTENT SYSTEM
+Create editable SEO page structure supporting:
+- slug
+- title
+- meta title
+- meta description
+- local keywords
+- page content
+- OpenGraph image
+
+7. COMPONENT REFACTORING
+Refactor existing components to dynamically pull data instead of hardcoded values.
+
+IMPORTANT:
+- Keep current UI appearance unchanged
+- Maintain responsive behavior
+- Avoid breaking layouts
+- Preserve existing component structure where possible
+
+8. CODE QUALITY
+- Use reusable TypeScript interfaces/types
+- Keep architecture modular and scalable
+- Avoid deeply nested messy structures
+- Keep naming consistent
+
+9. MOBILE-FIRST SAFETY
+Ensure:
+- dynamic content does not break mobile layouts
+- cards scale properly
+- text overflow is handled cleanly
+- media remains responsive
+
+10. PERFORMANCE
+- Avoid unnecessary rerenders
+- Lazy load heavy gallery media where possible
+- Keep architecture clean and maintainable
+
+DO NOT:
+- redesign the website
+- add random new sections
+- change the visual identity
+- introduce bloated CMS complexity
+
+Focus ONLY on transforming the existing site into a scalable editable hospitality content system.

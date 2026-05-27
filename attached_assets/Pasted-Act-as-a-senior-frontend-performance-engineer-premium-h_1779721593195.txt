@@ -1,0 +1,270 @@
+Act as a senior frontend performance engineer, premium hospitality UX refinement strategist, React optimization specialist, and scalable production-readiness architect.
+
+We are now creating ONLY the Performance Optimization, Frontend Stabilization, and Production Polish System for the Bella Nosh website.
+
+IMPORTANT:
+Do NOT generate new sections.
+Do NOT redesign the website from scratch.
+Do NOT add unnecessary visual complexity.
+Do NOT introduce feature bloat.
+Do NOT create backend systems.
+
+This phase is ONLY for:
+- frontend optimization
+- performance refinement
+- mobile responsiveness stabilization
+- component cleanup
+- render optimization
+- spacing consistency
+- production-quality polish
+- Replit-to-production transition refinement
+
+BUSINESS CONTEXT:
+Bella Nosh is a premium modern cafe/lounge located on Murthal Road, Sonipat, Haryana.
+
+The brand identity is:
+- cinematic
+- premium-modern
+- socially vibrant
+- warm and immersive
+- Instagrammable
+- celebration-focused
+- youth-oriented
+
+The refined experience should emotionally communicate:
+- smooth premium interaction
+- intentional design quality
+- polished hospitality branding
+- effortless browsing
+- production-grade professionalism
+
+The optimized frontend should make users feel:
+“This feels smooth, premium, and professionally built.”
+
+Create a complete frontend refinement and optimization system including:
+
+1. COMPONENT CLEANUP & REFACTORING
+Refactor and optimize:
+- oversized components
+- duplicated UI logic
+- repetitive Tailwind utilities
+- unnecessary wrappers
+- bloated layouts
+
+Organize the frontend into:
+- reusable UI systems
+- scalable architecture
+- maintainable component structures
+- cleaner separation of concerns
+
+Avoid:
+- giant monolithic components
+- duplicated styling patterns
+- deeply nested layouts
+- messy responsive logic
+
+2. RESPONSIVENESS STABILIZATION
+Audit and refine:
+- mobile breakpoints
+- tablet layouts
+- adaptive spacing
+- responsive typography
+- image scaling
+- section stacking behavior
+
+Ensure:
+- layout consistency across devices
+- stable rendering
+- smooth responsive transitions
+- professional mobile experience
+
+Avoid:
+- overflow bugs
+- compressed layouts
+- inconsistent breakpoints
+- unstable grids
+
+3. MOBILE UX POLISH
+Optimize specifically for:
+- Instagram-origin traffic
+- WhatsApp-origin users
+- Google Maps mobile visitors
+- one-handed browsing
+- vertical scrolling behavior
+
+Refine:
+- thumb ergonomics
+- CTA placement
+- mobile spacing rhythm
+- scroll pacing
+- touch interactions
+
+The experience should feel:
+- immersive
+- smooth
+- intentional
+- premium
+
+4. PERFORMANCE OPTIMIZATION
+Optimize the frontend for:
+- faster loading
+- smoother scrolling
+- reduced render overhead
+- lighter frontend execution
+- scalable performance
+
+Refine:
+- image loading behavior
+- lazy loading strategy
+- unnecessary re-renders
+- animation overhead
+- bundle efficiency
+
+Avoid:
+- oversized assets
+- render-heavy effects
+- unnecessary dependencies
+- excessive animation libraries
+
+5. IMAGE & MEDIA OPTIMIZATION
+Refine all media handling including:
+- responsive image scaling
+- optimized loading behavior
+- visual consistency
+- cinematic image treatment
+- gallery/media performance
+
+Ensure media:
+- remains immersive
+- loads efficiently
+- maintains premium quality
+- supports mobile performance
+
+Avoid:
+- oversized image rendering
+- inconsistent image ratios
+- heavy autoplay behavior
+- visual clutter
+
+6. SPACING & VISUAL CONSISTENCY REFINEMENT
+Audit and standardize:
+- section spacing
+- margin consistency
+- padding hierarchy
+- typography rhythm
+- card spacing
+- visual breathing room
+
+The interface should feel:
+- disciplined
+- premium
+- visually calm
+- intentionally designed
+
+Avoid:
+- uneven spacing
+- cluttered sections
+- random visual density
+- inconsistent hierarchy
+
+7. CTA & CONVERSION POLISH
+Refine:
+- booking CTA visibility
+- WhatsApp interaction clarity
+- reservation accessibility
+- event-booking touchpoints
+- sticky mobile CTA behavior
+
+Ensure CTAs:
+- remain premium
+- support conversion
+- avoid aggressive sales feel
+- maintain visual elegance
+
+Avoid:
+- CTA clutter
+- repetitive conversion prompts
+- spammy interaction behavior
+
+8. ANIMATION & INTERACTION REFINEMENT
+Audit and simplify:
+- hover interactions
+- transitions
+- motion hierarchy
+- scrolling effects
+- interactive feedback
+
+Interactions should feel:
+- lightweight
+- smooth
+- premium
+- intentional
+
+Avoid:
+- animation overload
+- excessive blur/glow effects
+- distracting motion systems
+- performance-heavy transitions
+
+9. CODEBASE CLEANUP
+Refine project structure by:
+- removing unused files
+- cleaning unnecessary dependencies
+- organizing utilities
+- improving folder structure
+- simplifying frontend architecture
+
+The codebase should feel:
+- scalable
+- professional
+- maintainable
+- production-ready
+
+10. REACT/TAILWIND OPTIMIZATION
+Optimize:
+- reusable utility patterns
+- component abstraction
+- styling consistency
+- responsive utility usage
+- frontend maintainability
+
+Avoid:
+- Tailwind duplication
+- inconsistent utility chains
+- bloated component styling
+- unnecessary abstraction complexity
+
+11. PRODUCTION-READINESS REFINEMENT
+Prepare the frontend for:
+- Vercel deployment
+- scalable hosting
+- future maintainability
+- production performance
+- professional frontend standards
+
+Ensure:
+- clean rendering
+- optimized responsiveness
+- maintainable architecture
+- premium UX quality
+
+IMPORTANT:
+Do NOT generate:
+- new homepage sections
+- backend systems
+- redesigns from scratch
+- additional feature complexity
+- admin dashboards
+- ecommerce systems
+
+ONLY refine:
+- performance
+- responsiveness
+- frontend quality
+- production readiness
+- UX polish
+- code cleanliness
+- visual consistency
+
+The final output should feel like:
+a production-grade premium hospitality frontend optimized for smooth performance, refined mobile UX, scalable architecture, and professional deployment readiness.

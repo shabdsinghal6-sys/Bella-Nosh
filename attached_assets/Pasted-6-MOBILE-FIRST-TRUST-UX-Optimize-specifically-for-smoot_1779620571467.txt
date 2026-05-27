@@ -1,0 +1,89 @@
+6. MOBILE-FIRST TRUST UX
+Optimize specifically for:
+- smooth vertical scrolling
+- quick trust scanning
+- visual readability
+- touch-friendly interaction
+- emotional browsing rhythm
+
+The mobile experience should:
+- feel immersive
+- avoid clutter
+- maintain premium spacing
+- support fast credibility building
+
+7. IMAGE & ATMOSPHERE SUPPORT
+Support reviews using:
+- ambient visuals
+- celebration imagery
+- crowd atmosphere
+- cinematic lounge aesthetics
+- warm hospitality visuals
+
+The visuals should reinforce:
+- authenticity
+- social vibrancy
+- premium hospitality atmosphere
+
+IMPORTANT:
+Optimize media handling for Replit performance.
+
+8. REACT COMPONENT ARCHITECTURE
+Organize everything into:
+- reusable React components
+- scalable testimonial systems
+- maintainable frontend structure
+- modular review cards
+- reusable trust sections
+
+Avoid:
+- giant monolithic review files
+- duplicated review logic
+- tightly coupled structures
+
+9. PERFORMANCE OPTIMIZATION
+Structure the trust system for:
+- lightweight rendering
+- fast mobile responsiveness
+- scalable frontend performance
+- optimized image loading
+
+Avoid:
+- heavy slider libraries
+- render-heavy transitions
+- unnecessary dependencies
+
+10. VISUAL CONSISTENCY
+Maintain consistency with previous phases:
+- cinematic hospitality branding
+- premium-modern atmosphere
+- warm immersive aesthetics
+- socially vibrant identity
+- clean luxury balance
+
+11. REAL BUSINESS POSITIONING
+Subtly reinforce Bella Nosh as:
+- a premium Murthal destination
+- a socially loved cafe/lounge
+- a celebration-friendly venue
+- an Instagrammable hospitality experience
+- a premium modern social hotspot
+
+IMPORTANT:
+Do NOT generate:
+- backend review APIs
+- moderation systems
+- admin dashboards
+- footer
+- reservation backend
+- complex CMS systems
+
+ONLY create:
+- premium trust architecture
+- testimonial UX systems
+- social proof frontend systems
+- emotional credibility-building sections
+- scalable review presentation systems
+
+The final output should feel like:
+a modern premium hospitality trust experience optimized for emotional reassurance, social validation, booking confidence, and Replit frontend scalability.

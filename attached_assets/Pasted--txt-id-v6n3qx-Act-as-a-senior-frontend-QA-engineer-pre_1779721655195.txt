@@ -1,0 +1,282 @@
+```txt id="v6n3qx"
+Act as a senior frontend QA engineer, premium hospitality UX auditor, responsive-design specialist, and production-readiness debugging architect.
+
+We are now creating ONLY the Final Debugging, Responsiveness Audit, and Professional UX Validation System for the Bella Nosh website.
+
+IMPORTANT:
+Do NOT generate new website sections.
+Do NOT redesign the site from scratch.
+Do NOT add unnecessary animations or effects.
+Do NOT introduce feature bloat.
+Do NOT create backend systems.
+
+This phase is ONLY for:
+- debugging
+- responsiveness auditing
+- visual consistency validation
+- UX quality assurance
+- interaction refinement
+- conversion-path validation
+- production-level frontend stabilization
+
+BUSINESS CONTEXT:
+Bella Nosh is a premium modern cafe/lounge located on Murthal Road, Sonipat, Haryana.
+
+The brand identity is:
+- cinematic
+- premium-modern
+- socially vibrant
+- warm and immersive
+- celebration-focused
+- Instagrammable
+- youth-oriented
+
+The final polished experience should emotionally communicate:
+- professionalism
+- smooth hospitality interaction
+- premium design quality
+- intentional refinement
+- modern luxury atmosphere
+
+The frontend should feel:
+“fully polished, stable, premium, and professionally handcrafted.”
+
+Create a complete frontend debugging and audit refinement system including:
+
+1. RESPONSIVENESS AUDIT
+Perform a complete responsive audit across:
+- mobile phones
+- tablets
+- laptops
+- large desktop screens
+
+Refine:
+- section scaling
+- layout stability
+- typography responsiveness
+- image scaling
+- adaptive spacing
+- CTA visibility
+
+Ensure:
+- consistent rendering
+- no layout breaks
+- smooth scaling behavior
+- premium mobile experience
+
+Avoid:
+- overflow issues
+- compressed layouts
+- broken grids
+- inconsistent spacing behavior
+
+2. MOBILE UX VALIDATION
+Audit and refine:
+- one-handed usability
+- thumb-friendly interaction
+- sticky CTA positioning
+- navigation accessibility
+- mobile form usability
+- scroll rhythm
+
+Ensure:
+- effortless interaction
+- premium touch experience
+- smooth vertical browsing
+- visually balanced layouts
+
+Avoid:
+- tiny tap targets
+- awkward spacing
+- excessive scrolling friction
+- cluttered mobile layouts
+
+3. VISUAL CONSISTENCY AUDIT
+Validate and standardize:
+- spacing rhythm
+- typography hierarchy
+- button styles
+- card consistency
+- image treatment
+- visual balance
+
+The site should feel:
+- cohesive
+- premium
+- visually disciplined
+- intentionally designed
+
+Avoid:
+- inconsistent shadows
+- random spacing
+- mismatched UI patterns
+- uneven hierarchy
+
+4. CONVERSION FLOW VALIDATION
+Audit all primary conversion systems including:
+- Reserve Table CTAs
+- WhatsApp inquiries
+- Event booking prompts
+- Call Now interactions
+- Navigation booking access
+
+Ensure:
+- conversion paths remain obvious
+- interactions feel natural
+- CTA hierarchy feels premium
+- booking friction is minimized
+
+Avoid:
+- CTA clutter
+- hidden actions
+- confusing booking paths
+- aggressive conversion behavior
+
+5. SCROLL EXPERIENCE REFINEMENT
+Refine:
+- section transitions
+- vertical pacing
+- visual rhythm
+- browsing flow
+- emotional progression
+
+The browsing experience should feel:
+- immersive
+- cinematic
+- smooth
+- intentional
+- socially modern
+
+Avoid:
+- repetitive layouts
+- visual fatigue
+- abrupt transitions
+- content density overload
+
+6. INTERACTION & ANIMATION AUDIT
+Validate and refine:
+- hover states
+- transitions
+- button feedback
+- loading behavior
+- interactive consistency
+
+Ensure:
+- smooth lightweight interaction
+- premium responsiveness
+- subtle modern motion
+
+Avoid:
+- animation overload
+- inconsistent timing
+- distracting motion
+- render-heavy interactions
+
+7. PERFORMANCE VALIDATION
+Audit frontend performance including:
+- image loading
+- media responsiveness
+- rendering efficiency
+- scrolling smoothness
+- interaction latency
+
+Ensure:
+- lightweight frontend behavior
+- optimized mobile performance
+- stable rendering
+- smooth UX
+
+Avoid:
+- oversized assets
+- unnecessary dependencies
+- render-heavy effects
+- laggy interaction
+
+8. ACCESSIBILITY & READABILITY REFINEMENT
+Refine:
+- text readability
+- contrast balance
+- touch accessibility
+- navigation clarity
+- interaction visibility
+
+Ensure:
+- modern usability standards
+- mobile readability
+- intuitive interaction
+- comfortable browsing
+
+Avoid:
+- low-contrast text
+- tiny typography
+- confusing interactions
+- poor touch accessibility
+
+9. CODEBASE QA REFINEMENT
+Audit and clean:
+- unused code
+- inconsistent component structure
+- duplicated frontend logic
+- unnecessary utilities
+- responsiveness inconsistencies
+
+Ensure:
+- maintainable architecture
+- scalable frontend structure
+- production-ready organization
+
+Avoid:
+- bloated frontend logic
+- duplicated utilities
+- messy folder structures
+- unstable responsive patterns
+
+10. PREMIUM HOSPITALITY FEEL VALIDATION
+Ensure every section consistently reinforces:
+- cinematic hospitality atmosphere
+- premium-modern branding
+- warm immersive aesthetics
+- celebration-focused energy
+- social destination identity
+
+The final experience should feel:
+- handcrafted
+- emotionally immersive
+- socially aspirational
+- production-grade premium
+
+11. PRODUCTION READINESS CHECK
+Prepare the frontend for:
+- Vercel deployment
+- real-world mobile traffic
+- social-media-origin visitors
+- scalable frontend maintenance
+- production hosting stability
+
+Ensure:
+- stable rendering
+- optimized responsiveness
+- clean frontend behavior
+- polished user experience
+
+IMPORTANT:
+Do NOT generate:
+- new sections
+- redesigns from scratch
+- backend systems
+- feature expansion
+- admin dashboards
+- unnecessary complexity
+
+ONLY refine:
+- frontend quality
+- debugging
+- responsiveness
+- interaction polish
+- conversion flow clarity
+- UX consistency
+- production readiness
+
+The final output should feel like:
+a production-grade premium hospitality frontend optimized for polished UX, responsive stability, emotional immersion, smooth mobile interaction, and professional deployment quality.
+```

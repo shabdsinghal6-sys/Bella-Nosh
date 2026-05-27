@@ -1,0 +1,257 @@
+```txt id="s8k4vp"
+Act as a senior local SEO strategist, hospitality search-ranking expert, structured-data architect, and scalable frontend optimization engineer.
+
+We are now creating ONLY the SEO, Local Ranking, and Search Discoverability Optimization System for the Bella Nosh website.
+
+IMPORTANT:
+Do NOT redesign the website.
+Do NOT generate new major sections.
+Do NOT create backend SEO dashboards.
+Do NOT introduce unnecessary frontend complexity.
+Do NOT generate spammy SEO patterns.
+
+This phase is ONLY for:
+- local SEO optimization
+- search discoverability
+- structured metadata refinement
+- Google indexing optimization
+- hospitality keyword targeting
+- mobile search UX refinement
+- production-level SEO architecture
+
+BUSINESS CONTEXT:
+Bella Nosh is a premium modern cafe/lounge located on:
+Murthal Road, Rajiv Gandhi Colony, Sonipat, Haryana 131001.
+
+Business positioning:
+- premium modern cafe/lounge
+- Instagrammable destination
+- celebration-focused venue
+- nightlife-inspired hospitality
+- youth-oriented social experience
+- premium dining and lounge atmosphere
+
+The SEO system should help Bella Nosh rank for searches such as:
+- best cafe in Murthal
+- best cafe in Sonipat
+- premium cafe Murthal
+- birthday cafe in Sonipat
+- date-night cafe Murthal
+- lounge cafe near Murthal
+- Instagrammable cafe Sonipat
+- party place in Murthal
+- cafe for birthday celebration Sonipat
+
+The optimization should emotionally reinforce:
+- premium destination identity
+- modern hospitality quality
+- social relevance
+- local popularity
+- celebration culture
+
+Create a complete SEO and discoverability optimization system including:
+
+1. LOCAL SEO OPTIMIZATION
+Optimize the website structure for:
+- Google local rankings
+- Murthal/Sonipat discoverability
+- hospitality-related searches
+- mobile search visibility
+- local destination discovery
+
+Refine:
+- location relevance
+- geographic signals
+- local hospitality positioning
+- search intent clarity
+
+Avoid:
+- keyword stuffing
+- spammy location repetition
+- unnatural SEO wording
+
+2. META TITLE & DESCRIPTION SYSTEM
+Create optimized metadata systems for:
+- homepage
+- reservations
+- events
+- gallery
+- menu
+- contact/location pages
+
+Metadata should:
+- feel premium
+- support click-through rates
+- reinforce local relevance
+- communicate atmosphere and experience
+
+Avoid:
+- robotic SEO titles
+- excessive keyword repetition
+- generic metadata
+
+3. STRUCTURED DATA / SCHEMA OPTIMIZATION
+Implement scalable schema structure for:
+- restaurant business data
+- local business information
+- operating hours
+- ratings/reviews
+- contact details
+- maps/location
+- social links
+
+Ensure:
+- clean structured data architecture
+- scalable frontend implementation
+- Google-friendly organization
+
+Avoid:
+- bloated schema duplication
+- unnecessary structured data complexity
+
+4. MOBILE SEARCH EXPERIENCE OPTIMIZATION
+Optimize specifically for:
+- Google Maps users
+- Instagram-origin visitors
+- mobile hospitality searches
+- local discovery behavior
+- reservation-focused traffic
+
+Ensure:
+- fast mobile rendering
+- readable search previews
+- optimized CTA accessibility
+- smooth mobile navigation
+
+5. IMAGE SEO OPTIMIZATION
+Refine:
+- alt text structure
+- media naming conventions
+- image loading behavior
+- responsive image handling
+- gallery discoverability
+
+Ensure:
+- media supports search visibility
+- images remain performant
+- cinematic visuals remain optimized
+
+Avoid:
+- oversized media assets
+- generic image naming
+- SEO-unfriendly media handling
+
+6. CONTENT SEO REFINEMENT
+Refine existing content for:
+- local relevance
+- hospitality search intent
+- celebration/event discoverability
+- premium cafe positioning
+- nightlife/lounge discoverability
+
+The content should:
+- feel natural
+- remain premium
+- maintain cinematic hospitality branding
+- support local discoverability
+
+Avoid:
+- robotic SEO paragraphs
+- spammy keyword repetition
+- low-quality filler text
+
+7. GOOGLE MAPS & LOCAL DISCOVERY SUPPORT
+Optimize frontend structure for:
+- map indexing
+- local trust signals
+- directions accessibility
+- mobile navigation behavior
+- search visibility reinforcement
+
+Ensure:
+- easy discoverability
+- smooth map interaction
+- premium hospitality positioning
+
+8. PAGE PERFORMANCE SEO SUPPORT
+Optimize:
+- loading speed
+- frontend rendering
+- responsive performance
+- image optimization
+- Core Web Vitals readiness
+
+Ensure:
+- smooth mobile performance
+- lightweight frontend behavior
+- scalable rendering efficiency
+
+Avoid:
+- performance-heavy effects
+- render bottlenecks
+- oversized dependencies
+
+9. INTERNAL LINKING & NAVIGATION SEO
+Refine:
+- navigation hierarchy
+- internal page linking
+- reservation discoverability
+- event section discoverability
+- gallery/menu accessibility
+
+Ensure:
+- intuitive crawl structure
+- user-friendly navigation
+- SEO-friendly architecture
+
+Avoid:
+- confusing navigation hierarchy
+- broken internal linking
+- orphaned sections
+
+10. SOCIAL DISCOVERABILITY OPTIMIZATION
+Optimize for:
+- Instagram sharing previews
+- WhatsApp sharing previews
+- social media link previews
+- hospitality visual presentation
+
+Ensure:
+- cinematic preview appearance
+- premium social presentation
+- high click-through potential
+
+11. PRODUCTION SEO READINESS
+Prepare the frontend for:
+- Google indexing
+- Vercel deployment
+- scalable search visibility
+- future content expansion
+- local hospitality growth
+
+Ensure:
+- clean SEO architecture
+- maintainable metadata systems
+- scalable discoverability structure
+- production-grade optimization
+
+IMPORTANT:
+Do NOT generate:
+- backend SEO dashboards
+- spammy SEO systems
+- fake content pages
+- keyword-stuffed sections
+- unnecessary feature complexity
+
+ONLY refine:
+- search visibility
+- local SEO
+- metadata systems
+- discoverability architecture
+- structured data
+- mobile search experience
+- production SEO readiness
+
+The final output should feel like:
+a production-grade premium hospitality SEO system optimized for local discoverability, Google ranking potential, mobile search behavior, and scalable frontend search performance.
+```

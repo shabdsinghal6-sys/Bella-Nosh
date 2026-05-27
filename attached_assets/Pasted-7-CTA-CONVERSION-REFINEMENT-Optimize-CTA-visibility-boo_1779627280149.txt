@@ -1,0 +1,93 @@
+7. CTA & CONVERSION REFINEMENT
+Optimize:
+- CTA visibility
+- booking flow accessibility
+- WhatsApp interaction positioning
+- sticky CTA usability
+- reservation clarity
+
+CTAs should:
+- feel elegant
+- remain visible
+- support fast conversion
+- avoid aggressive behavior
+
+Avoid:
+- CTA clutter
+- conversion friction
+- overwhelming mobile overlays
+
+8. MOBILE PERFORMANCE REFINEMENT
+Optimize frontend behavior for:
+- lightweight rendering
+- smoother scrolling
+- faster interaction feedback
+- responsive performance
+- reduced frontend overhead
+
+Avoid:
+- render-heavy effects
+- unnecessary animations
+- oversized dependencies
+- performance bottlenecks
+
+9. VISUAL CONSISTENCY REFINEMENT
+Ensure all sections maintain:
+- unified spacing rhythm
+- cohesive visual hierarchy
+- premium hospitality atmosphere
+- cinematic warmth
+- modern luxury balance
+
+Refine inconsistencies across:
+- cards
+- typography
+- buttons
+- image treatments
+- section transitions
+
+10. REACT COMPONENT REFINEMENT
+Refactor frontend architecture for:
+- cleaner responsiveness logic
+- reusable mobile utilities
+- maintainable adaptive layouts
+- scalable responsive behavior
+
+Avoid:
+- duplicated responsive code
+- bloated component logic
+- inconsistent breakpoint handling
+
+11. REAL MOBILE USER BEHAVIOR OPTIMIZATION
+Optimize specifically for users coming from:
+- Instagram
+- Google Maps
+- WhatsApp
+- mobile browsers
+- social media links
+
+The experience should prioritize:
+- instant visual engagement
+- quick scanning
+- smooth interaction
+- low friction booking behavior
+
+IMPORTANT:
+Do NOT generate:
+- new homepage sections
+- backend systems
+- redesigns from scratch
+- advanced animation systems
+- admin dashboards
+- new feature complexity
+
+ONLY refine:
+- mobile UX
+- responsiveness
+- spacing rhythm
+- interaction quality
+- frontend consistency
+- performance-conscious usability
+
+The final output should feel like:
+a polished premium hospitality mobile experience optimized for smooth interaction, emotional immersion, modern browsing behavior, and Replit frontend scalability.

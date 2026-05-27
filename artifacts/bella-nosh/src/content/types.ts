@@ -1,0 +1,183 @@
+/**
+ * Shared TypeScript interfaces and types for the Bella Nosh content system.
+ * All domain-specific types live here to keep the architecture consistent.
+ */
+
+// ── Menu ─────────────────────────────────────────────────────────────────────
+
+export type MenuCategory =
+  | "Starters"
+  | "Mains"
+  | "Pizza"
+  | "Mocktails"
+  | "Desserts"
+  | "Beverages";
+
+export type MenuBadge =
+  | "Trending"
+  | "Chef's Pick"
+  | "Most Loved"
+  | "New"
+  | "Signature"
+  | "Veg Special";
+
+export interface MenuItem {
+  id: string;
+  name: string;
+  description: string;
+  price: string;
+  image: string;
+  category: MenuCategory;
+  badge?: MenuBadge;
+  veg: boolean;
+  featured?: boolean;
+  seasonal?: boolean;
+}
+
+// ── Events ───────────────────────────────────────────────────────────────────
+
+export type EventType =
+  | "Birthday"
+  | "Date Night"
+  | "Group Party"
+  | "Corporate"
+  | "Private Lounge";
+
+export interface EventTypeItem {
+  type: EventType;
+  emoji: string;
+  tagline: string;
+  image: string;
+  highlight: string;
+}
+
+export interface EventPackage {
+  id: string;
+  name: string;
+  tier: "Silver" | "Gold" | "Premium";
+  pricePerPerson: string;
+  minGuests: number;
+  tagline: string;
+  features: string[];
+  badge?: string;
+  highlighted?: boolean;
+}
+
+// ── Gallery ──────────────────────────────────────────────────────────────────
+
+export interface ReelItem {
+  id: string;
+  thumbnail: string;
+  alt: string;
+  caption: string;
+  likes: string;
+  views: string;
+  tag: string;
+  instagramUrl?: string;
+  featured?: boolean;
+}
+
+export interface GalleryTile {
+  id: string;
+  src: string;
+  alt: string;
+  span: "small" | "tall" | "wide" | "large";
+  category: "food" | "ambience" | "celebration" | "drinks" | "crowd";
+  featured?: boolean;
+}
+
+// ── Reviews / Trust ───────────────────────────────────────────────────────────
+
+export interface Review {
+  id: string;
+  quote: string;
+  author: string;
+  location: string;
+  occasion: string;
+  occasionEmoji: string;
+  rating: 5 | 4;
+  featured?: boolean;
+  platform?: "Google" | "Zomato" | "JustDial";
+}
+
+export interface ExperienceTile {
+  id: string;
+  label: string;
+  sublabel: string;
+  image: string;
+  alt: string;
+  emotion: string;
+}
+
+export interface AggregateRating {
+  rating: number;
+  reviewCount: string;
+  platforms: string[];
+  stats: Array<{ value: string; label: string }>;
+}
+
+// ── Config ────────────────────────────────────────────────────────────────────
+
+export interface BusinessHours {
+  day: string;
+  hours: string;
+}
+
+export interface SocialLink {
+  label: string;
+  full: string;
+  href: string;
+  testId: string;
+}
+
+export interface QuickAction {
+  id: string;
+  label: string;
+  icon: string;
+  href: string;
+  primary?: boolean;
+}
+
+// ── Homepage ──────────────────────────────────────────────────────────────────
+
+export interface HeroConfig {
+  image: string;
+  imageAlt: string;
+  headline: string;
+  headlineAccent: string;
+  subheadline: string;
+}
+
+export interface SocialProofItem {
+  icon: "star" | "users" | "party" | "pin";
+  value: string;
+  label: string;
+  sub: string;
+}
+
+export interface ExperienceCategory {
+  image: string;
+  imageAlt: string;
+  eyebrow: string;
+  headline: string;
+  description: string;
+  cta: string;
+  ctaTarget: "reservation" | "events" | "menu";
+  featured?: boolean;
+}
+
+export interface InstagramSocialCue {
+  value: string;
+  label: string;
+}
+
+// ── SEO ───────────────────────────────────────────────────────────────────────
+
+export interface SeoPage {
+  slug: string;
+  title: string;
+  metaTitle: string;
+  metaDescription: string;
+  localKeywords: string[];
+  ogImage?: string;
+}

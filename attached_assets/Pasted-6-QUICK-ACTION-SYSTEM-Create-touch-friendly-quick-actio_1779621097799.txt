@@ -1,0 +1,90 @@
+6. QUICK ACTION SYSTEM
+Create touch-friendly quick-action areas including:
+- Reserve Table
+- WhatsApp Inquiry
+- Call Now
+- Directions
+- Instagram Visit
+
+The quick actions should:
+- remain highly accessible
+- feel premium
+- support mobile-first interaction
+
+Avoid:
+- oversized floating systems
+- CTA overload
+- cluttered footer hierarchy
+
+7. MOBILE-FIRST FOOTER UX
+Optimize specifically for:
+- vertical phone browsing
+- touch-friendly spacing
+- quick scanning
+- smooth footer interaction
+- mobile readability
+
+The mobile footer should:
+- avoid clutter
+- maintain visual breathing room
+- support effortless navigation
+
+8. REACT COMPONENT ARCHITECTURE
+Organize everything into:
+- reusable React components
+- scalable footer systems
+- maintainable frontend structure
+- modular CTA systems
+- reusable retention sections
+
+Avoid:
+- giant monolithic footer files
+- duplicated logic
+- tightly coupled layouts
+
+9. PERFORMANCE OPTIMIZATION
+Structure everything for:
+- lightweight rendering
+- fast mobile loading
+- scalable frontend performance
+- responsive interaction
+
+Avoid:
+- render-heavy animations
+- oversized social embeds
+- unnecessary dependencies
+
+10. VISUAL CONSISTENCY
+Maintain consistency with previous phases:
+- cinematic hospitality branding
+- premium-modern atmosphere
+- warm immersive aesthetics
+- socially vibrant identity
+- clean luxury balance
+
+11. REAL BUSINESS CONTEXT
+Use and reinforce:
+- Bella Nosh branding
+- Murthal Road identity
+- premium lounge positioning
+- modern celebration culture
+- social destination atmosphere
+
+IMPORTANT:
+Do NOT generate:
+- backend email systems
+- CRM automation
+- advanced loyalty databases
+- popup-heavy marketing systems
+- admin dashboards
+- backend APIs
+
+ONLY create:
+- premium footer UX
+- retention-focused frontend systems
+- loyalty/engagement architecture
+- scalable footer structure
+- mobile-first hospitality footer experience
+
+The final output should feel like:
+a modern premium hospitality footer and retention experience optimized for repeat visits, emotional connection, social engagement, and Replit frontend scalability.

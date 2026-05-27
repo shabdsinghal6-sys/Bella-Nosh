@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Bella Nosh"
+version = "1.0.0"
+id = "artifacts/bella-nosh"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22044
+
+[services.development]
+run = "pnpm --filter @workspace/bella-nosh run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/bella-nosh", "run", "build" ]
+publicDir = "artifacts/bella-nosh/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22044"
+BASE_PATH = "/"
