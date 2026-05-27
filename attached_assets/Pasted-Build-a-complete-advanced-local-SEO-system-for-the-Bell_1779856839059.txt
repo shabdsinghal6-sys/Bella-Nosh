@@ -1,0 +1,159 @@
+Build a complete advanced local SEO system for the Bella Nosh website without redesigning the existing UI.
+
+IMPORTANT:
+Do NOT rebuild the website.
+Do NOT change branding or layout structure.
+Do NOT replace completed components.
+
+ONLY focus on:
+- local SEO architecture
+- discoverability
+- metadata optimization
+- ranking-focused content structure
+- scalable SEO page system
+
+The website targets users searching in:
+- Murthal
+- Sonipat
+- Haryana
+- nearby Delhi NCR audience
+
+GOAL:
+Increase rankings for local hospitality and restaurant-related searches.
+
+Create a scalable local SEO structure for a premium restaurant/lounge/cafe experience website.
+
+IMPORTANT:
+Maintain:
+- existing design system
+- existing responsiveness
+- current premium hospitality branding
+- current component architecture
+
+PHASE REQUIREMENTS:
+
+1. CREATE LOCAL SEO LANDING PAGE SYSTEM
+
+Generate reusable SEO page architecture for pages like:
+- Best Cafe in Murthal
+- Best Lounge in Sonipat
+- Couple Cafe Near Murthal
+- Birthday Celebration Cafe Haryana
+- Live Music Cafe Haryana
+- Best Restaurant for Parties in Sonipat
+- Instagrammable Cafe in Haryana
+
+Pages should:
+- feel premium and editorial
+- not feel spammy
+- include strong local search intent
+- maintain cinematic hospitality feel
+
+2. SEO PAGE STRUCTURE
+
+Each SEO page should support:
+- hero section
+- local-intent heading
+- optimized metadata
+- FAQ section
+- social proof
+- internal linking
+- CTA sections
+- reservation CTA
+- WhatsApp CTA
+- Google Maps integration
+
+3. METADATA SYSTEM
+
+Create scalable metadata architecture supporting:
+- dynamic titles
+- meta descriptions
+- OpenGraph tags
+- local keywords
+- structured page metadata
+
+4. LOCAL SCHEMA IMPLEMENTATION
+
+Add:
+- Restaurant schema
+- LocalBusiness schema
+- FAQ schema
+- Event schema support
+- review/rating schema support
+
+5. INTERNAL LINKING SYSTEM
+
+Improve discoverability by:
+- linking SEO pages intelligently
+- connecting menu/event/gallery pages
+- strengthening local authority signals
+
+6. GOOGLE MAPS & LOCAL TRUST
+
+Optimize:
+- map embeds
+- contact consistency
+- local references
+- business information structure
+
+7. PERFORMANCE + SEO
+
+Ensure:
+- SEO pages load fast
+- metadata renders properly
+- pages remain mobile optimized
+- no bloated layouts
+- no excessive animations hurting SEO
+
+8. CONTENT STYLE
+
+The SEO pages should:
+- feel premium
+- feel human-written
+- support conversion
+- maintain hospitality storytelling
+- emotionally attract visitors
+
+Avoid:
+- robotic SEO stuffing
+- generic AI wording
+- keyword spam
+- repetitive layouts
+
+9. ARCHITECTURE REQUIREMENTS
+
+Use:
+- scalable reusable page templates
+- editable SEO data structures
+- modular page generation approach
+
+Suggested structure:
+
+/content/seo-pages.json
+
+Each page should support:
+- title
+- slug
+- meta description
+- target keyword
+- hero content
+- FAQs
+- CTA content
+
+10. BUSINESS GOAL
+
+The system should help Bella Nosh:
+- rank locally
+- increase reservations
+- increase event inquiries
+- increase Google discoverability
+- improve organic traffic
+- improve trust and authority
+
+IMPORTANT:
+Focus on:
+- SEO infrastructure
+- scalable local discoverability
+- conversion-focused hospitality SEO
+
+NOT on redesigning the entire website.

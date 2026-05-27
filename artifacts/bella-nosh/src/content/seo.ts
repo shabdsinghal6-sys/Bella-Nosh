@@ -15,10 +15,27 @@
  *   canonicalUrl    — canonical URL (set when page has a preferred URL)
  */
 
-import type { SeoPage } from "./types";
+import type { SeoPage, SeoFaq } from "./types";
 import { BRAND, LOCATION, SOCIAL } from "./config";
 
 export { type SeoPage };
+
+// ── Schema builders ───────────────────────────────────────────────────────────
+
+export function buildFaqSchema(faqs: SeoFaq[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+}
 
 export const SEO_PAGES: SeoPage[] = [
   {
@@ -89,6 +106,45 @@ export const SEO_PAGES: SeoPage[] = [
 ];
 
 // ── JSON-LD structured data config ───────────────────────────────────────────
+
+export const JSON_LD_LOCAL_BUSINESS = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  name: BRAND.name,
+  description:
+    "Bella Nosh is Sonipat's premium café, lounge, and events space on Murthal Road — rated 4.6★ on Google with 1,000+ reviews.",
+  url: BRAND.websiteUrl,
+  telephone: "+919050900233",
+  priceRange: "₹₹",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: LOCATION.street,
+    addressLocality: LOCATION.city,
+    addressRegion: LOCATION.state,
+    postalCode: LOCATION.pin,
+    addressCountry: "IN",
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: LOCATION.lat,
+    longitude: LOCATION.lng,
+  },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      opens: "14:00",
+      closes: "23:30",
+    },
+  ],
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.6",
+    reviewCount: "1000",
+    bestRating: "5",
+  },
+  sameAs: [SOCIAL.instagram, SOCIAL.facebook, SOCIAL.zomato],
+} as const;
 
 export const JSON_LD_RESTAURANT = {
   "@context": "https://schema.org",

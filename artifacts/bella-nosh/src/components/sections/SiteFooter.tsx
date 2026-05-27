@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { FooterVIPStrip } from "@/components/footer/FooterVIPStrip";
 import { FooterQuickActions } from "@/components/footer/FooterQuickActions";
+import { FooterSeoLinks } from "@/components/footer/FooterSeoLinks";
 import { FOOTER_NAV, SOCIAL_LINKS, HOURS_INFO, LOCATION_INFO } from "@/components/footer/footerData";
 
 export function SiteFooter() {
@@ -177,6 +178,9 @@ export function SiteFooter() {
             </div>
           </div>
         </motion.div>
+
+        {/* ── Popular Searches (SEO internal links) ────────────────── */}
+        <FooterSeoLinks />
 
         {/* ── Bottom bar ───────────────────────────────────────────── */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-7 border-t border-border/20">

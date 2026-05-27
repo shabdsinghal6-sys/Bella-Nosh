@@ -219,3 +219,41 @@ export interface SeoPage {
   ogImage?: string;
   canonicalUrl?: string;
 }
+
+export interface SeoFaq {
+  question: string;
+  answer: string;
+}
+
+export interface SeoHeroContent {
+  eyebrow: string;
+  headline: string;
+  headlineAccent?: string;
+  subheadline: string;
+  image: string;
+  imageAlt: string;
+  ctaLabel: string;
+  ctaWhatsAppMsg?: string;
+}
+
+export interface SeoInternalLink {
+  label: string;
+  href: string;
+  description: string;
+  external?: boolean;
+}
+
+export interface SeoLandingPage {
+  slug: string;
+  metaTitle: string;
+  metaDescription: string;
+  targetKeyword: string;
+  localKeywords: string[];
+  ogImage: string;
+  canonicalUrl?: string;
+  hero: SeoHeroContent;
+  introHeadline: string;
+  introBody: string;
+  faqs: SeoFaq[];
+  internalLinks: SeoInternalLink[];
+}
