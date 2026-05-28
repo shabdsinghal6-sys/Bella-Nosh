@@ -1,0 +1,151 @@
+Build an advanced WhatsApp conversion funnel system for the Bella Nosh website.
+
+IMPORTANT:
+Do NOT redesign the website.
+Do NOT rebuild completed sections.
+Do NOT change the current branding or layout hierarchy.
+
+ONLY focus on:
+- WhatsApp-first conversion flow
+- inquiry optimization
+- reservation convenience
+- mobile-first conversion UX
+- hospitality inquiry automation
+
+Maintain:
+- existing design system
+- current responsiveness
+- premium hospitality feel
+- current component architecture
+
+GOAL:
+Turn WhatsApp into the primary conversion engine for:
+- reservations
+- event bookings
+- inquiries
+- customer communication
+
+PHASE REQUIREMENTS:
+
+1. STICKY WHATSAPP CTA SYSTEM
+
+Create premium sticky WhatsApp CTAs for:
+- mobile
+- desktop
+- reservation sections
+- event sections
+- footer quick actions
+
+Buttons should feel:
+- premium
+- clear
+- touch-friendly
+- conversion-focused
+
+2. SMART INQUIRY PRESETS
+
+Support quick inquiry types such as:
+- Reserve Table
+- Birthday Booking
+- Couple Reservation
+- Corporate Event
+- Menu Inquiry
+- General Inquiry
+
+Each preset should generate pre-filled WhatsApp messages.
+
+3. RESERVATION FLOW OPTIMIZATION
+
+Create frictionless WhatsApp reservation experience.
+
+Support:
+- quick reservation actions
+- occasion-based inquiries
+- guest count flow
+- instant contact UX
+- mobile-first interaction design
+
+4. EVENT BOOKING FLOW
+
+Optimize WhatsApp event inquiries for:
+- birthdays
+- family functions
+- corporate events
+- celebrations
+- nightlife bookings
+
+Support:
+- inquiry presets
+- event-type selection
+- CTA optimization
+
+5. MOBILE-FIRST UX
+
+Ensure:
+- thumb-friendly interactions
+- fast CTA visibility
+- responsive floating actions
+- clean mobile spacing
+- smooth interactions
+
+The system should feel:
+- instant
+- effortless
+- modern
+
+6. CTA PLACEMENT OPTIMIZATION
+
+Strategically place WhatsApp CTAs in:
+- hero sections
+- event sections
+- gallery sections
+- menu sections
+- footer
+- sticky mobile areas
+
+Avoid:
+- excessive CTA spam
+- visually overwhelming layouts
+
+7. CONVERSION PSYCHOLOGY
+
+The WhatsApp system should:
+- reduce friction
+- encourage fast action
+- increase convenience
+- feel personal
+- improve trust
+
+Visitors should feel:
+“Booking here feels easy.”
+
+8. TRACKING SUPPORT
+
+Prepare architecture for:
+- WhatsApp click tracking
+- inquiry conversion tracking
+- CTA analytics support
+
+Maintain clean scalable structure.
+
+9. PERFORMANCE REQUIREMENTS
+
+Ensure:
+- lightweight implementation
+- fast mobile performance
+- responsive behavior
+- smooth rendering
+
+10. IMPORTANT
+
+Focus ONLY on:
+- WhatsApp conversion optimization
+- inquiry UX
+- reservation convenience
+- mobile-first conversion flow
+
+Do NOT:
+- redesign unrelated sections
+- break responsiveness
+- clutter the UI
+- overcomplicate interactions

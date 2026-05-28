@@ -7,6 +7,7 @@ import { MENU_ITEMS, MENU_CATEGORIES, type MenuCategory } from "@/components/men
 import { BellaButton } from "@/components/bella/BellaButton";
 import { BellaSectionHeader } from "@/components/bella/BellaSectionHeader";
 import { scrollToSection } from "@/lib/scroll";
+import { WA_PRESETS, buildPresetUrl, trackWAClick } from "@/components/whatsapp/whatsappPresets";
 
 export function FeaturedMenuSection() {
   const [activeCategory, setActiveCategory] = useState<MenuCategory>("Appetizers");
@@ -96,13 +97,14 @@ export function FeaturedMenuSection() {
               Kitchen Open
             </span>
             <a
-              href="https://wa.me/919050900233"
+              href={buildPresetUrl(WA_PRESETS.find(p => p.id === "reserve")!)}
               target="_blank"
               rel="noopener noreferrer"
               data-testid="menu-whatsapp-order"
+              onClick={() => trackWAClick("menu-section-reserve")}
               className="text-[11px] uppercase tracking-widest font-medium text-primary hover:text-primary/80 transition-colors focus:outline-none whitespace-nowrap inline-link"
             >
-              Order via WhatsApp →
+              Reserve via WhatsApp →
             </a>
           </div>
         </motion.div>

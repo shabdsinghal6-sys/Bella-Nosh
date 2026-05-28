@@ -8,9 +8,10 @@ const CALL_URL = "tel:+919050900233";
 
 interface StickyMobileCTAProps {
   hidden?: boolean;
+  onWhatsAppClick?: () => void;
 }
 
-export function StickyMobileCTA({ hidden = false }: StickyMobileCTAProps) {
+export function StickyMobileCTA({ hidden = false, onWhatsAppClick }: StickyMobileCTAProps) {
   const [pastHero, setPastHero] = useState(false);
 
   useEffect(() => {
@@ -73,24 +74,42 @@ export function StickyMobileCTA({ hidden = false }: StickyMobileCTAProps) {
             {/* Divider */}
             <div className="w-px bg-white/8 self-stretch" aria-hidden="true" />
 
-            {/* WhatsApp */}
-            <a
-              href={WHATSAPP_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-testid="sticky-cta-whatsapp"
-              className={cn(
-                "flex flex-col items-center justify-center gap-1 px-5 py-3",
-                "text-foreground/60 hover:text-foreground transition-colors duration-150",
-                "focus:outline-none active:bg-white/5"
-              )}
-              aria-label="WhatsApp enquiry"
-            >
-              <MessageCircle size={18} className="text-green-400/80" aria-hidden="true" />
-              <span className="text-[9px] uppercase tracking-widest font-medium opacity-70">
-                WhatsApp
-              </span>
-            </a>
+            {/* WhatsApp — opens inquiry drawer if callback provided, else direct link */}
+            {onWhatsAppClick ? (
+              <button
+                onClick={onWhatsAppClick}
+                data-testid="sticky-cta-whatsapp"
+                className={cn(
+                  "flex flex-col items-center justify-center gap-1 px-5 py-3",
+                  "text-foreground/60 hover:text-foreground transition-colors duration-150",
+                  "focus:outline-none active:bg-white/5"
+                )}
+                aria-label="WhatsApp enquiry"
+              >
+                <MessageCircle size={18} className="text-green-400/80" aria-hidden="true" />
+                <span className="text-[9px] uppercase tracking-widest font-medium opacity-70">
+                  WhatsApp
+                </span>
+              </button>
+            ) : (
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="sticky-cta-whatsapp"
+                className={cn(
+                  "flex flex-col items-center justify-center gap-1 px-5 py-3",
+                  "text-foreground/60 hover:text-foreground transition-colors duration-150",
+                  "focus:outline-none active:bg-white/5"
+                )}
+                aria-label="WhatsApp enquiry"
+              >
+                <MessageCircle size={18} className="text-green-400/80" aria-hidden="true" />
+                <span className="text-[9px] uppercase tracking-widest font-medium opacity-70">
+                  WhatsApp
+                </span>
+              </a>
+            )}
 
             {/* Divider */}
             <div className="w-px bg-white/8 self-stretch" aria-hidden="true" />

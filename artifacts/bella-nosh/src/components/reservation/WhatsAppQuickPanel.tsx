@@ -1,14 +1,19 @@
 import { motion } from "framer-motion";
-import { MessageCircle, Phone, Clock, Star, Users } from "lucide-react";
-import { QUICK_INQUIRIES, buildQuickWhatsApp } from "./reservationUtils";
+import { Phone, Clock, Star, Users } from "lucide-react";
+import { WA_PRESETS, buildPresetUrl, trackWAClick } from "@/components/whatsapp/whatsappPresets";
 
 const TRUST_SIGNALS = [
-  { icon: Star,   value: "4.6★",     label: "Google Rating" },
-  { icon: Users,  value: "1,000+",   label: "Happy Guests" },
-  { icon: Clock,  value: "< 1 hr",   label: "Response Time" },
+  { icon: Star,  value: "4.6★",   label: "Google Rating" },
+  { icon: Users, value: "1,000+", label: "Happy Guests" },
+  { icon: Clock, value: "< 1 hr", label: "Response Time" },
 ];
 
 export function WhatsAppQuickPanel() {
+  const handleClick = (presetId: string, url: string) => {
+    trackWAClick(presetId);
+    window.open(url, "_blank", "noopener,noreferrer");
+  };
+
   return (
     <div className="flex flex-col gap-6" data-testid="whatsapp-quick-panel">
 
@@ -26,39 +31,53 @@ export function WhatsAppQuickPanel() {
         </p>
       </div>
 
-      {/* Quick inquiry buttons */}
+      {/* Quick inquiry buttons — all 6 presets */}
       <div className="flex flex-col gap-2.5">
-        {QUICK_INQUIRIES.map((inq, i) => (
-          <motion.a
-            key={inq.id}
-            href={buildQuickWhatsApp(inq.message)}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-testid={`quick-inquiry-${inq.id}`}
-            initial={{ opacity: 0, x: 12 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: i * 0.07 }}
-            whileTap={{ scale: 0.98 }}
-            className="group flex items-center gap-4 p-4 rounded-xl border border-white/8 bg-white/4 hover:bg-white/8 hover:border-primary/20 transition-all focus:outline-none cursor-pointer"
-          >
-            {/* WhatsApp icon */}
-            <div className="w-9 h-9 rounded-lg bg-[#25d366]/12 flex items-center justify-center shrink-0 group-hover:bg-[#25d366]/20 transition-colors">
-              <MessageCircle size={16} className="text-[#25d366]" aria-hidden="true" />
-            </div>
-            <div className="flex-1 min-w-0">
-              <p className="text-sm font-medium text-foreground leading-tight">
-                {inq.label}
-              </p>
-              <p className="text-[11px] text-muted-foreground mt-0.5">
-                {inq.sublabel}
-              </p>
-            </div>
-            <span className="text-muted-foreground/40 group-hover:text-primary transition-colors text-sm">
-              →
-            </span>
-          </motion.a>
-        ))}
+        {WA_PRESETS.map((preset, i) => {
+          const url = buildPresetUrl(preset);
+          return (
+            <motion.button
+              key={preset.id}
+              onClick={() => handleClick(preset.id, url)}
+              data-testid={`quick-inquiry-${preset.id}`}
+              initial={{ opacity: 0, x: 12 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: i * 0.07 }}
+              whileTap={{ scale: 0.98 }}
+              className="group flex items-center gap-4 p-4 rounded-xl border border-white/8 bg-white/4 hover:bg-white/8 hover:border-primary/20 transition-all focus:outline-none cursor-pointer w-full text-left"
+            >
+              {/* Emoji */}
+              <span className="text-base w-7 text-center shrink-0" aria-hidden="true">
+                {preset.emoji}
+              </span>
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center gap-2">
+                  <p className="text-sm font-medium text-foreground leading-tight">
+                    {preset.label}
+                  </p>
+                  {preset.badge && (
+                    <span
+                      className="text-[9px] uppercase tracking-wider font-semibold px-1.5 py-0.5 rounded-full shrink-0"
+                      style={{
+                        background: "hsl(133 69% 49% / 0.15)",
+                        color: "#25d366",
+                      }}
+                    >
+                      {preset.badge}
+                    </span>
+                  )}
+                </div>
+                <p className="text-[11px] text-muted-foreground mt-0.5 truncate">
+                  {preset.sublabel}
+                </p>
+              </div>
+              <span className="text-muted-foreground/40 group-hover:text-primary transition-colors text-sm shrink-0">
+                →
+              </span>
+            </motion.button>
+          );
+        })}
       </div>
 
       {/* Divider */}

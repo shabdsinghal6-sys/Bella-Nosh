@@ -1,0 +1,213 @@
+Build an advanced high-converting event funnel optimization system for the Bella Nosh website.
+
+IMPORTANT:
+Do NOT redesign the website.
+Do NOT rebuild completed sections.
+Do NOT change the current branding, typography, or layout structure.
+
+ONLY focus on:
+- event booking optimization
+- premium event storytelling
+- hospitality conversion psychology
+- inquiry funnel refinement
+- high-ticket booking experience
+
+Maintain:
+- existing design system
+- current responsiveness
+- premium cinematic hospitality feel
+- current component architecture
+
+GOAL:
+Increase:
+- birthday bookings
+- corporate bookings
+- couple reservations
+- celebration inquiries
+- premium event conversions
+
+The event system should emotionally communicate:
+- celebration
+- exclusivity
+- premium experiences
+- memorable moments
+- social energy
+
+PHASE REQUIREMENTS:
+
+1. EVENT CATEGORY SYSTEM
+
+Create visually distinct event experiences for:
+- Birthday Celebrations
+- Couple Experiences
+- Corporate Gatherings
+- Family Functions
+- Anniversary Dinners
+- Private Parties
+- Celebration Nights
+
+Each category should:
+- feel emotionally distinct
+- maintain consistent branding
+- support conversion-focused storytelling
+
+2. PREMIUM EVENT SHOWCASE SECTIONS
+
+Build immersive sections featuring:
+- event ambience
+- decor visuals
+- crowd energy
+- celebration setups
+- lighting atmosphere
+- premium dining experiences
+
+The layouts should feel:
+- cinematic
+- premium
+- emotional
+- social-media-friendly
+
+3. EVENT PACKAGE PRESENTATION
+
+Create premium package presentation system supporting:
+- package title
+- package highlights
+- guest capacity
+- optional pricing display
+- decor inclusions
+- food inclusions
+- CTA actions
+
+Packages should feel:
+- aspirational
+- premium
+- easy to understand
+- visually clean
+
+Avoid:
+- cluttered pricing tables
+- corporate-style layouts
+- overwhelming information density
+
+4. HIGH-CONVERTING EVENT CTA SYSTEM
+
+Create optimized CTAs such as:
+- Book Birthday Event
+- Plan Your Celebration
+- Reserve Event Space
+- Talk on WhatsApp
+- Customize Your Event
+
+CTA placement should strategically appear in:
+- event sections
+- gallery sections
+- package sections
+- sticky mobile areas
+
+5. EVENT INQUIRY FLOW
+
+Create frictionless inquiry experience supporting:
+- event type selection
+- guest count
+- preferred date
+- budget range
+- decor preferences
+- WhatsApp quick inquiry
+
+The inquiry flow should feel:
+- easy
+- premium
+- personal
+- fast
+
+6. COUPLE EXPERIENCE POSITIONING
+
+Build premium sections for:
+- date nights
+- candlelight dinners
+- romantic ambience
+- private experiences
+
+Focus on:
+- emotional storytelling
+- ambience visuals
+- premium atmosphere
+
+7. CORPORATE EVENT POSITIONING
+
+Create refined corporate-focused sections supporting:
+- team dinners
+- private gatherings
+- celebration events
+- networking experiences
+
+Maintain:
+- premium hospitality tone
+- modern professional presentation
+
+8. EVENT CONVERSION PSYCHOLOGY
+
+The system should subtly increase:
+- urgency
+- emotional desire
+- exclusivity perception
+- premium value perception
+
+Visitors should feel:
+“This would be an amazing place to celebrate.”
+
+9. MOBILE-FIRST EVENT UX
+
+Ensure:
+- smooth inquiry flow
+- touch-friendly CTAs
+- responsive layouts
+- fast mobile browsing
+- scroll-friendly storytelling
+
+10. EVENT DATA ARCHITECTURE
+
+Create scalable editable structure.
+
+Suggested structure:
+
+/content/events.json
+
+Support:
+- event type
+- title
+- description
+- package details
+- images
+- CTA text
+- optional pricing
+- guest limits
+
+Avoid hardcoding event content into components.
+
+11. PERFORMANCE REQUIREMENTS
+
+Maintain:
+- fast loading
+- responsive rendering
+- optimized media handling
+- lightweight interactions
+
+Avoid:
+- bloated animations
+- slow transitions
+- heavy rendering
+
+12. IMPORTANT
+
+Focus ONLY on:
+- event conversion optimization
+- premium hospitality storytelling
+- emotional booking experience
+- scalable event architecture
+
+Do NOT:
+- redesign unrelated sections
+- break existing responsiveness
+- overcomplicate the UX
+- clutter layouts
